@@ -12,8 +12,7 @@ Report a vulnerability in private.  There are two ways, and the choice
 is yours.
 
 **GitHub's private vulnerability reporting** is the first choice,
-because the report, the discussion and the advisory then stay in one
-place:
+because the report and the discussion then stay in one place:
 
 - **A package** (`novolang/<name>`): open the package's repository,
   choose **Security**, then **Report a vulnerability**.
@@ -48,13 +47,13 @@ A report in which something is missing is still welcome.
 | We confirm that the report has arrived | Within three working days |
 | We say whether we can reproduce it, and how severe we judge it | As soon as we know; we tell you if it takes longer than two weeks |
 | A fix is released | As soon as the fix is verified, in the next patch release; patch releases are frequent.  A fix that needs a breaking change ships in a patch as a named security exception, with its migration line in the release notes |
-| An advisory is published | With the release that carries the fix |
+| A public notice is published | With the release that carries the fix: in its release notes and as an entry in the public tracker at `novo-lang.org` |
 
 We keep the details private until the fix is released, and we ask the
 same of you.  If you plan to publish, tell us the date and we will plan
 the release with you.
 
-The advisory names the reporter unless you ask us not to.
+The notice names the reporter unless you ask us not to.
 
 ## Supported versions
 
